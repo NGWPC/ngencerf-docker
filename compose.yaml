@@ -1,0 +1,12 @@
+name: ngencerf
+
+include:
+  - ../ngencerf-server/compose.yaml
+
+services:
+  ngencerf-ui:
+    extends:
+      file: ../nextgen_ui/compose.yaml
+      service: ngencerf-app
+    depends_on:
+      - ngencerf-services
