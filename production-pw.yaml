@@ -1,0 +1,13 @@
+name: ngencerf
+
+include:
+  - ../ngencerf-server/production-pw.yaml
+
+services:
+  ngencerf-ui:
+    extends:
+      file: ../nextgen_ui/production-pw.yaml
+      service: ngencerf-app
+    depends_on:
+      - ngencerf-services
+
