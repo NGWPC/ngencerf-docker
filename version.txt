@@ -1,3 +1,0 @@
-version=1.1.0
-date=2025-02-26
-commit=d3dd319c01d8bb4c2df65b5f3b2839aa9e1b972d
