@@ -6,7 +6,7 @@ include:
 services:
   ngencerf-ui:
     extends:
-      file: ../ngencerf_ui/production-pw.yaml
+      file: ../ngencerf-ui/production-pw.yaml
       service: ngencerf-app
     depends_on:
       - ngencerf-services
